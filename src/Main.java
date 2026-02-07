@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        // Задача 1
+        // Задача 1 на проверку
         System.out.println("Задача 1:");
         int age = 20;
         if (age >= 18) {
@@ -10,7 +10,7 @@ public class Main {
                     ", то он не достиг совершеннолетия, нужно немного подождать");
         }
 
-        // Задача 2
+        // Задача 2 на проверку
         System.out.println("\nЗадача 2:");
         int temperature = 3;
         if (temperature < 5) {
@@ -21,7 +21,7 @@ public class Main {
                     " градусов, можно идти без шапки");
         }
 
-        // Задача 3
+        // Задача 3 на проверку
         System.out.println("\nЗадача 3:");
         int speed = 70;
         if (speed > 60) {
@@ -32,7 +32,7 @@ public class Main {
                     ", то можно ездить спокойно");
         }
 
-        // Задача 4
+        // Задача 4 на проверку
         System.out.println("\nЗадача 4:");
         int personAge = 25;
         if (personAge >= 2 && personAge <= 6) {
@@ -52,7 +52,7 @@ public class Main {
                     ", то он слишком мал для учреждений");
         }
 
-        // Задача 5
+        // Задача 5 на проверку
         System.out.println("\nЗадача 5:");
         int childAge = 10;
         boolean hasAdult = true; // есть ли взрослый
@@ -73,7 +73,7 @@ public class Main {
                     ", то ему можно кататься на аттракционе без сопровождения взрослого");
         }
 
-        // Задача 6
+        // Задача 6 на проверку
         System.out.println("\nЗадача 6:");
         int totalCapacity = 102;
         int seatingCapacity = 60;
@@ -89,7 +89,7 @@ public class Main {
             System.out.println("Вагон переполнен!");
         }
 
-        // Задача 7
+        // Задача 7 на проверку
         System.out.println("\nЗадача 7:");
         int one = 10;
         int two = 20;
